@@ -1,4 +1,4 @@
-The client can send the following commands to the server:
+A [[Bot|Bot]] can send the following commands to the server:
 - move forward
 - turn left
 - turn right
