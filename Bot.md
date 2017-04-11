@@ -7,4 +7,4 @@
 |owner|[[User|User]]||
 |wins|unsigned||
 |total|unsigned||
-|code|???|The bot's code. Send [[Commands|Commands]] to the server.|
+|code|???|The bot's code. Sends [[Commands|Commands]] to the server.|
