@@ -1,0 +1,9 @@
+# Bot
+
+|Property|Type|Description|
+|--------|----|-----------|
+|id|opaque|unique identifier|
+|name|string|human readable (duplicates acceptable? or not?)|
+|owner|User||
+|wins|unsigned||
+|total|unsigned||
