@@ -1,6 +1,7 @@
 Welcome to the boom-splat wiki!
 
-[Socket.IO](https://socket.io/)
-[Blockly](https://developers.google.com/blockly/)
-[Auth0](https://auth0.com/)
-[G Suite](https://gsuite.google.com/together/)
+Built with:
+- [Socket.IO](https://socket.io/)
+- [Blockly](https://developers.google.com/blockly/)
+- [Auth0](https://auth0.com/)
+- [G Suite](https://gsuite.google.com/together/)
