@@ -7,4 +7,4 @@
 |owner|[[User|User]]||
 |wins|unsigned||
 |total|unsigned||
-|code|code|The bot's code. [[Expressions|Expressions]] that send [[Commands|Commands]] to the server.|
+|code|string|The bot's code. [[Expressions|Expressions]] that send [[Commands|Commands]] to the server.|
