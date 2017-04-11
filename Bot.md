@@ -7,3 +7,4 @@
 |owner|[[User|User]]||
 |wins|unsigned||
 |total|unsigned||
+|code|???|The bot's code|
