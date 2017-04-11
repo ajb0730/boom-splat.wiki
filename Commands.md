@@ -1,6 +1,6 @@
 # Commands
 
-The code in a [[Bot|Bot]] can send the following commands to the server.
+The [[code|Expressions]] in a [[Bot|Bot]] can send the following commands to the server.
 
 ## move forward
 
