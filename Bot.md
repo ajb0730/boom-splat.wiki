@@ -4,6 +4,6 @@
 |--------|----|-----------|
 |id|opaque|unique identifier|
 |name|string|human readable (duplicates acceptable? or not?)|
-|owner|User||
+|owner|[[User|User]]||
 |wins|unsigned||
 |total|unsigned||
